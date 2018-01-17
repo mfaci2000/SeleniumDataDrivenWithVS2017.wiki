@@ -1,4 +1,3 @@
-Welcome to the SeleniumDataDrivenWithVS2017 wiki!
 This project provides a smaple template for building testing framework using the page object model (POM) architecture. For the solution, we use Visual Studio 2017 community edition with C# and Selenium. 
 
 The framework supports the following test
